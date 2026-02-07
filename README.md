@@ -1,16 +1,45 @@
-# React + Vite
+# PixelWave Agency
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Creative agency website built with React + Vite, featuring smooth page transitions, 3D visuals powered by `react-three/fiber` and `@react-three/drei`, and a clean, responsive UI.
 
-Currently, two official plugins are available:
+## Tech Stack
+- React (Vite)
+- React Router
+- Framer Motion
+- three.js via `@react-three/fiber` and `@react-three/drei`
+- ESLint (configured)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Getting Started
 
-## React Compiler
+### Prerequisites
+- Node.js 18+ and npm
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### Install & Run
+```bash
+npm install
+npm run dev
+```
+The dev server will print a local URL to open in your browser.
 
-## Expanding the ESLint configuration
+### Build & Preview
+```bash
+npm run build
+npm run preview
+```
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Project Structure
+- `src/components/` — UI components like `Navbar`, `Footer`, `Hero3D`
+- `src/pages/` — routed pages: `Home`, `Projects`, `Services`, `Contact`
+- `public/models/` — 3D assets loaded by the 3D components
+- `src/styles/` — global styles
+
+## Linting
+```bash
+npm run lint
+```
+
+## Deployment
+Any static hosting compatible with Vite build output works (e.g., Netlify, Vercel, GitHub Pages). Build artifacts are in `dist/` after `npm run build`.
+
+## License
+Proprietary. Do not redistribute without permission.
